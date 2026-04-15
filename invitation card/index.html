@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Marriage Anniversary | SIMA &amp; ANAND</title>
+  <meta
+    name="description"
+    content="A warm anniversary congratulations card celebrating Mummy and Papa with heartfelt wishes and cherished photos."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gate-intro" id="gateIntro" aria-hidden="false">
+    <div class="flower-shower" id="flowerShower" aria-hidden="true"></div>
+    <div class="gate-floral gate-floral-left" aria-hidden="true"></div>
+    <div class="gate-floral gate-floral-right" aria-hidden="true"></div>
+    <div class="gate-door gate-left"></div>
+    <div class="gate-door gate-right"></div>
+
+    <div class="gate-center">
+      <p class="gate-label">Celebrating a beautiful journey together</p>
+      <div class="gate-monogram">S&nbsp;&middot;&nbsp;A</div>
+      <p class="gate-names">Mummy &amp; Papa</p>
+      <p class="gate-hint">Tap the door knob to open the card</p>
+    </div>
+
+    <button class="gate-knob" id="gateKnob" aria-label="Turn the door knob to open the anniversary card"></button>
+  </div>
+
+  <div class="page-wash" aria-hidden="true"></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <div class="hero-visual" aria-hidden="true">
+      <img
+        class="hero-photo"
+        src="./assets/anniversary-2.jpeg"
+        alt="SIMA and ANAND seated back-to-back on steps in front of an elegant sculptural backdrop"
+      >
+    </div>
+
+    <nav class="topbar">
+      <span class="brand-mark">Happy Marriage Anniversary</span>
+      <a href="#wish" class="top-link">Our Wish</a>
+    </nav>
+
+    <div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+    <div class="hero-grid">
+      <section class="hero-copy">
+        <p class="eyebrow">A heartfelt congratulations card</p>
+        <h1 class="hero-title">
+          <span>Mummy</span>
+          <em>&amp;</em>
+          <span>Papa</span>
+        </h1>
+        <p class="hero-text">
+          Congratulations on your marriage anniversary. Wishing you both another year of
+          love, laughter, togetherness, and countless beautiful memories.
+        </p>
+
+        <div class="hero-actions">
+          <button class="primary-button magnetic" data-scroll="#wish">Read the Wish</button>
+          <a href="#memories" class="secondary-link">See the Moments</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="scroll-cue">
+      <span class="scroll-line" aria-hidden="true"></span>
+      <span>Scroll to unfold the celebration</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="section message-section" id="wish">
+      <div class="message-copy reveal">
+        <p class="section-label">A Special Wish</p>
+        <h2>May your bond keep growing stronger with every smile, every prayer, and every season you share together.</h2>
+        <p class="message-body">
+          Happy marriage anniversary to a truly wonderful couple. May your hearts always stay
+          close, your home stay joyful, and your journey stay blessed with peace, health,
+          and endless companionship.
+        </p>
+      </div>
+
+      <figure class="message-photo reveal">
+        <img
+          src="assets/mumpa2.jpeg"
+          alt="SIMA and ANAND sharing a spiritual and joyful temple moment"
+          loading="lazy"
+        >
+      </figure>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="gallery-header reveal">
+        <p class="section-label">Cherished Moments</p>
+        <h2>Two simple frames, one lasting story of love, devotion, and togetherness.</h2>
+      </div>
+
+      <div class="memory-grid">
+        <figure class="memory-card memory-card-wide reveal">
+          <img
+            src="assets/mumpa1.jpeg"
+            alt="SIMA and ANAND seated together outdoors in a playful anniversary portrait"
+            loading="lazy"
+          >
+          <figcaption>Side by side, through every chapter.</figcaption>
+        </figure>
+
+        <figure class="memory-card reveal">
+          <img
+            src="assets/mumpa3.jpeg"
+            alt="SIMA and ANAND taking part in a temple ritual"
+            loading="lazy"
+          >
+          <figcaption>Love celebrated with faith, gratitude, and joy.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section blessing-section reveal">
+      <p class="section-label">Congratulations</p>
+      <h2>Happy Marriage Anniversary, Mummy &amp; Papa</h2>
+      <p class="closing-copy">
+        Wishing you both many more beautiful years filled with happiness, understanding,
+        laughter, and precious moments together.
+      </p>
+      <a href="#top" class="secondary-link">Back to the Top</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
